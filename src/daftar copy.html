@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toko Online</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-orange-500 p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <div class="text-white text-2xl font-bold">ShopeeClone</div>
+      <div class="flex-1 mx-4">
+        <input type="text" placeholder="Cari produk..." class="w-full p-2 rounded-md" />
+      </div>
+      <div class="flex gap-4 items-center text-white">
+        <button class="hover:underline">Login</button>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9m13-9l2 9m-5-9v6" />
+        </svg>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="container mx-auto mt-6">
+    <div class="bg-orange-200 h-40 rounded-lg flex items-center justify-center text-3xl font-bold text-orange-700">
+      Promo Hari Ini!
+    </div>
+  </div>
+
+  <!-- Kategori -->
+  <div class="container mx-auto mt-6 grid grid-cols-4 gap-4">
+    <div class="bg-white p-4 rounded shadow text-center">Elektronik</div>
+    <div class="bg-white p-4 rounded shadow text-center">Fashion</div>
+    <div class="bg-white p-4 rounded shadow text-center">Kesehatan</div>
+    <div class="bg-white p-4 rounded shadow text-center">Olahraga</div>
+  </div>
+
+  <!-- Produk -->
+  <div class="container mx-auto mt-6">
+    <h2 class="text-xl font-semibold mb-4">Produk Terlaris</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/150" alt="Produk" class="mb-2">
+        <h3 class="text-sm font-semibold">Nama Produk 1</h3>
+        <p class="text-orange-500 font-bold">Rp 100.000</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/150" alt="Produk" class="mb-2">
+        <h3 class="text-sm font-semibold">Nama Produk 2</h3>
+        <p class="text-orange-500 font-bold">Rp 250.000</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/150" alt="Produk" class="mb-2">
+        <h3 class="text-sm font-semibold">Nama Produk 3</h3>
+        <p class="text-orange-500 font-bold">Rp 75.000</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://via.placeholder.com/150" alt="Produk" class="mb-2">
+        <h3 class="text-sm font-semibold">Nama Produk 4</h3>
+        <p class="text-orange-500 font-bold">Rp 180.000</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-orange-500 mt-10 p-6 text-white text-center">
+    &copy; 2025 ShopeeClone. All rights reserved.
+  </footer>
+
+</body>
+</html>
